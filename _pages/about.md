@@ -3,6 +3,8 @@ permalink: /
 title: "About me"
 excerpt: "About me"
 author_profile: true
+lang: en
+ref: home
 redirect_from: 
   - /about/
   - /about.html
